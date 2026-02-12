@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UK Police Data</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>UK Police Data</h1>
+        <p>Información de policía del Reino Unido</p>
+    </header>
+
+    <main>
+        
+        <section class="seccion">
+            <h2>Fuerzas Policiales </h2>
+            <div id="lista-fuerzas" class="grid-tarjetas">
+                <p>Cargando...</p>
+            </div>
+        </section>
+
+       
+        <div id="detalle-fuerza" class="detalle oculto">
+            <button onclick="cerrarDetalle('detalle-fuerza')">Volver</button>
+            <div id="contenido-fuerza"></div>
+        </div>
+
+        
+        <section class="seccion">
+            <h2>Fuerza Específica: Leicestershire</h2>
+            <div id="lista-fuerza-especifica" class="grid-tarjetas">
+                <p>Cargando...</p>
+            </div>
+        </section>
+
+        
+        <div id="detalle-fuerza-especifica" class="detalle oculto">
+            <button onclick="cerrarDetalle('detalle-fuerza-especifica')"> Volver</button>
+            <div id="contenido-fuerza-especifica"></div>
+        </div>
+
+        
+        <section class="seccion">
+            <h2>Oficiales Superiores de Leicestershire</h2>
+            <div id="lista-oficiales" class="grid-tarjetas">
+                <p>Cargando...</p>
+            </div>
+        </section>
+
+        <div id="detalle-oficial" class="detalle oculto">
+            <button onclick="cerrarDetalle('detalle-oficial')"> Volver</button>
+            <div id="contenido-oficial"></div>
+        </div>
+
+        <section class="seccion">
+            <h2>Categorías de Crímenes</h2>
+            <div id="lista-categorias" class="grid-tarjetas">
+                <p>Cargando...</p>
+            </div>
+        </section>
+
+        <div id="detalle-categoria" class="detalle oculto">
+            <button onclick="cerrarDetalle('detalle-categoria')">Volver</button>
+            <div id="contenido-categoria"></div>
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>

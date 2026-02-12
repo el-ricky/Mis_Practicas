@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Prácticas - Portafolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Mis Prácticas de Programación</h1>
+            <p>Proyectos y ejercicios desarrollados</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="grid-practicas">
+
+            <div class="tarjeta-practica" onclick="abrirPractica('Practica_1')">
+                <div class="numero-practica">01</div>
+                <h3>Práctica 1</h3>
+                <p>Primera practica con JavaScript</p>
+            </div>
+
+            <div class="tarjeta-practica" onclick="abrirPractica('Practica_2')">
+                <div class="numero-practica">02</div>
+                <h3>Práctica 2</h3>
+                <p>Pagina web trabajado con Geolocalizacion, señalando nuestra casa en el mapa con un poligono</p>
+            </div>
+
+            <div class="tarjeta-practica" onclick="abrirPractica('Practica_3')">
+                <div class="numero-practica">03</div>
+                <h3>Práctica 3</h3>
+                <p>Pagina web Trabajando con una API (Dragon Ball)</p>
+            </div>
+
+            <div class="tarjeta-practica" onclick="abrirPractica('Practica_4')">
+                <div class="numero-practica">04</div>
+                <h3>Práctica 4</h3>
+                <p>Pagina utilizando nuestra propia API (Proyecto Integrador)</p>
+            </div>
+
+            <div class="tarjeta-practica" onclick="abrirPractica('Practica_5')">
+                <div class="numero-practica">05</div>
+                <h3>Práctica 5</h3>
+                <p>Busqueda y ver datalles de un productos con la API de DummyJson</p>
+            </div>
+
+            <div class="tarjeta-practica" onclick="abrirPractica('Practica_6')">
+                <div class="numero-practica">06</div>
+                <h3>Práctica 6</h3>
+                <p>Panel de control de Productos de DummyJson</p>
+            </div>
+
+            <div class="tarjeta-practica" onclick="abrirPractica('Practica_7')">
+                <div class="numero-practica">07</div>
+                <h3>Práctica 7</h3>
+                <p>Practica trabajando con API de GITHUB </p>
+            </div>
+
+            
+            <div class="tarjeta-practica" onclick="abrirPractica('Practica_8')">
+                <div class="numero-practica">08</div>
+                <h3>Práctica 8</h3>
+                <p>Practica con API Libre</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Desarrollado como parte del curso de programación</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

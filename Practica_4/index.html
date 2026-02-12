@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salones - API</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <header class="header">
+   
+      <nav class="header__nav">
+      <a href="#" class="nav__link">Inicio</a>
+      <a href="#" class="nav__link">Reservar</a>
+      <a href="#" class="nav__link">Nosotros</a>
+      <a href="#" class="nav__link">Servicios</a>
+      <a href="#" class="nav__link">Contacto</a>
+    </nav>
+
+    <div class="header__actions">
+      <button class="btn-cerrar">Cerrar Sesión</button>
+    </div>
+  </header>
+
+ 
+  <main class="main">
+
+    <section class="salones">
+
+      <div class="salones__top">
+
+        <h1 class="salones__titulo">Salones</h1>
+        <button class="btn-ver" onclick="cargarSalones()">Ver Salones</button>
+      </div>
+
+      <div id="contenedor-salones"></div>
+    </section>
+  </main>
+
+  <script src="salones.js"></script>
+</body>
+</html>
